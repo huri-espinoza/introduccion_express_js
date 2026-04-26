@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1001,
+    "titulo": "Sweet Child O' Mine",
+    "artista": "Guns N' Roses",
+    "tono": "D"
+  },
+  {
+    "id": 1002,
+    "titulo": "Livin' on a Prayer",
+    "artista": "Bon Jovi",
+    "tono": "Em"
+  },
+  {
+    "id": 1003,
+    "titulo": "With or Without You",
+    "artista": "U2",
+    "tono": "D"
+  },
+  {
+    "id": 1004,
+    "titulo": "Smells Like Teen Spirit",
+    "artista": "Nirvana",
+    "tono": "F"
+  },
+  {
+    "id": 1005,
+    "titulo": "Nothing Else Matters",
+    "artista": "Metallica",
+    "tono": "Em"
+  },
+  {
+    "id": 1006,
+    "titulo": "Wonderwall",
+    "artista": "Oasis",
+    "tono": "F#m"
+  },
+  {
+    "id": 1007,
+    "titulo": "Every Breath You Take",
+    "artista": "The Police",
+    "tono": "A"
+  },
+  {
+    "id": 1008,
+    "titulo": "November Rain",
+    "artista": "Guns N' Roses",
+    "tono": "C"
+  },
+  {
+    "id": 1009,
+    "titulo": "Under the Bridge",
+    "artista": "Red Hot Chili Peppers",
+    "tono": "E"
+  },
+  {
+    "id": 1010,
+    "titulo": "Zombie",
+    "artista": "The Cranberries",
+    "tono": "Em"
+  }
+]
